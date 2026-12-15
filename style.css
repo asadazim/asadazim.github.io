@@ -91,6 +91,24 @@ header.site .sub { font-size: 1.05rem; }
 .features strong { display: block; color: var(--teal); }
 @media (prefers-color-scheme: dark) { .features strong { color: var(--gold); } }
 
+/* App cards (root page) */
+.apps { list-style: none; padding: 0; display: grid; gap: .85rem; grid-template-columns: 1fr; }
+.app-card {
+  display: flex; gap: 1rem; align-items: flex-start; margin: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--gold);
+  border-radius: 8px;
+  padding: 1rem;
+}
+.app-card img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
+.app-info { min-width: 0; }
+.app-info h3 { margin: 0 0 .2rem; color: var(--teal); }
+@media (prefers-color-scheme: dark) { .app-info h3 { color: var(--gold); } }
+.app-info p { margin: 0 0 .4rem; }
+.app-links { display: flex; flex-wrap: wrap; gap: 0 1rem; }
+.app-links a { display: inline-flex; align-items: center; min-height: 44px; }
+
 /* Buttons */
 .btn {
   display: inline-flex; align-items: center; justify-content: center;
@@ -158,6 +176,6 @@ footer p { margin: .25rem 0 0; }
 @media (min-width: 40rem) {
   header.site h1 { font-size: 2.4rem; }
   header.site .headline { font-size: 2.1rem; }
-  .features { grid-template-columns: 1fr 1fr; }
+  .features, .apps { grid-template-columns: 1fr 1fr; }
   .shots { margin: 0; padding-left: 0; padding-right: 0; scroll-padding: 0; }
 }

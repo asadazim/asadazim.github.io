@@ -6,7 +6,8 @@ Plain HTML and CSS. No build step, no trackers, no analytics, no external fonts 
 
 ## Files
 
-- `index.html` landing page (hero, feature cards, screenshots)
+- `index.html` root page: "Apps by Asad Azim" list with one card per app
+- `salah-beacon/index.html` Salah Beacon landing page (hero, feature cards, screenshots), at `/salah-beacon/`
 - `faq.html` FAQ (native `<details>`; anchor ids such as `#adhan` open the matching answer)
 - `privacy.html` privacy policy (needed for Google Play)
 - `terms.html` terms of use
@@ -18,21 +19,20 @@ Plain HTML and CSS. No build step, no trackers, no analytics, no external fonts 
 
 ## Play button swap (when the app is live)
 
-In `index.html`, find the header comment "When the app is live". Delete the line `<span class="btn pending">Coming soon to Google Play</span>` and the comment markers around the `<a class="btn" href="https://play.google.com/store/apps/details?id=com.salahbeacon.app">Get it on Google Play</a>` line so it becomes a real link. Do not use Google's badge artwork unless you take it from Google's official brand page yourself.
+In `salah-beacon/index.html`, find the header comment "When the app is live". Delete the line `<span class="btn pending">Coming soon to Google Play</span>` and the comment markers around the `<a class="btn" href="https://play.google.com/store/apps/details?id=com.salahbeacon.app">Get it on Google Play</a>` line so it becomes a real link. Do not use Google's badge artwork unless you take it from Google's official brand page yourself.
 
 ## Keeping the policy true
 
 Version 1 has no ads and no purchases. Before a later version adds ads or a purchase, update `privacy.html`, `terms.html`, `faq.html` and `delete-data.html` first, listing every ad partner with a link to its privacy policy.
 
-## Backlog: more apps on this site (do when app 2 starts)
+## Adding another app
 
-Decided 15 Dec 2026: the root stays the Salah Beacon home for now. When a second app is made:
+The root `index.html` is the "Apps by Asad Azim" list page. The Salah Beacon home is now `/salah-beacon/`.
 
-1. Make the root `index.html` an "Apps by Asad Azim" list page.
-2. Move the Salah Beacon home page to `/salah-beacon/` (update canonical/og URLs).
-3. Give each new app its own folder, for example `/app2/`, with its own privacy policy and terms.
-4. **Never move** `/privacy.html`, `/terms.html`, `/delete-data.html`, `/faq.html` or `/app-config.json`: the released Salah Beacon app links to them. They stay Salah Beacon's pages.
-5. `/app-ads.txt` stays at the root and holds the ad lines for all apps.
+1. Give the new app its own folder (`/app-name/`) with its own `index.html`, privacy policy and terms.
+2. Add a card for it on the root `index.html` (copy the existing `app-card` item).
+3. **Never move** `/privacy.html`, `/terms.html`, `/delete-data.html`, `/faq.html` or `/app-config.json`: the released Salah Beacon app links to them. They stay Salah Beacon's pages.
+4. `/app-ads.txt` stays at the root and holds the ad lines for all apps.
 
 ## Publish on GitHub Pages
 
