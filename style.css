@@ -1,0 +1,94 @@
+/* Salah Beacon site - plain CSS, system fonts, no external resources */
+:root {
+  --bg: #f6f4ee;
+  --surface: #ffffff;
+  --text: #1c2b2b;
+  --muted: #526262;
+  --teal: #0f5257;
+  --teal-dark: #0a3a3e;
+  --gold: #b8892a;
+  --border: #dcd6c6;
+  --link: #0b6a70;
+  --on-teal: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0c1c1e;
+    --surface: #132a2d;
+    --text: #e9efec;
+    --muted: #a3b8b5;
+    --teal: #1b6f75;
+    --teal-dark: #0a3a3e;
+    --gold: #e2b653;
+    --border: #28464a;
+    --link: #6fd0d6;
+    --on-teal: #ffffff;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+  font-size: 1.0625rem;
+}
+a { color: var(--link); }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+header.site {
+  background: var(--teal-dark);
+  color: var(--on-teal);
+  padding: 2.5rem 1.25rem 2.25rem;
+  border-bottom: 4px solid var(--gold);
+}
+header.site .wrap, main, footer .wrap { max-width: 44rem; margin: 0 auto; }
+header.site h1 { margin: 0 0 .4rem; font-size: 2rem; line-height: 1.2; }
+header.site p { margin: 0; font-size: 1.15rem; opacity: .95; }
+header.site a { color: var(--on-teal); }
+nav.top { margin-bottom: 1.25rem; font-size: .95rem; }
+nav.top a { margin-right: 1rem; text-decoration: none; border-bottom: 1px solid var(--gold); }
+main { padding: 1.5rem 1.25rem 2.5rem; }
+h2 { color: var(--teal); margin-top: 2rem; font-size: 1.4rem; line-height: 1.3; }
+@media (prefers-color-scheme: dark) { h2 { color: var(--gold); } }
+h3 { margin-top: 1.5rem; font-size: 1.1rem; }
+ul { padding-left: 1.25rem; }
+li { margin: .35rem 0; }
+.features { list-style: none; padding: 0; display: grid; gap: .85rem; }
+.features li {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--gold);
+  border-radius: 8px;
+  padding: .85rem 1rem;
+  margin: 0;
+}
+.features strong { display: block; color: var(--teal); }
+@media (prefers-color-scheme: dark) { .features strong { color: var(--gold); } }
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: #1b1500;
+  font-weight: 700;
+  text-decoration: none;
+  padding: .8rem 1.4rem;
+  border-radius: 999px;
+  margin: 1rem 0 .25rem;
+}
+.btn:hover { filter: brightness(1.07); }
+.muted { color: var(--muted); font-size: .95rem; }
+.todo { background: #fff3c4; color: #4a3800; padding: 0 .3rem; border-radius: 3px; font-weight: 600; }
+@media (prefers-color-scheme: dark) { .todo { background: #5a4710; color: #ffeaa0; } }
+.note {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: .75rem 1rem;
+}
+footer { border-top: 1px solid var(--border); padding: 1.25rem; color: var(--muted); font-size: .92rem; }
+footer a { margin-right: 1rem; }
+@media (min-width: 40rem) {
+  header.site h1 { font-size: 2.6rem; }
+  .features { grid-template-columns: 1fr 1fr; }
+}

@@ -1,0 +1,12 @@
+# app-ads.txt for Salah Beacon
+# PLACEHOLDER. The AppLovin line is added after the AppLovin account is approved.
+# Do not invent values. Copy the exact lines AppLovin shows in the dashboard
+# (MAX > Account > IAB supply chain validation / app-ads.txt) and paste them here.
+#
+# Format: <ad system domain>, <publisher account ID>, <relationship>, <certification authority ID>
+# TODO: replace with the real AppLovin line(s), for example:
+# applovin.com, TODO_PUBLISHER_ID, DIRECT, TODO_CERT_AUTHORITY_ID
+#
+# Also add a line for each bidder network that requires one (TODO).
+# This file must be served at the ROOT of the developer website domain
+# listed in the Google Play store listing (https://your-domain/app-ads.txt).
